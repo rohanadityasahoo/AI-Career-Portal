@@ -11,6 +11,9 @@ __pycache__/
 uploads/*
 !uploads/.gitkeep
 
+outputs/*
+!outputs/.gitkeep
+
 tmp/pdf_render/
 tmp/docx_render/
 

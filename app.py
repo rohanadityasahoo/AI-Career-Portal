@@ -17,7 +17,7 @@ app = Flask(__name__)
 # FLASK CONFIGURATION
 # ============================================================
 
-app.secret_key = os.getenv("SECRET_KEY", "careerpilot-development-secret-key")
+app.secret_key = os.getenv("SECRET_KEY") or os.urandom(32)
 
 # Limit file uploads to 16 MB maximum
 app.config["MAX_CONTENT_LENGTH"] = 16 * 1024 * 1024
